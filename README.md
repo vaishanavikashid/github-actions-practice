@@ -1,7 +1,7 @@
-#GitHub-Actions
+# GitHub-Actions
 
-##Concepts
+## Concepts
 
-##1.Workflows
+## 1.Workflows
 
 To create a GitHub actions workflow you need a folder called `./github/workflow`
